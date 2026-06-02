@@ -1,0 +1,33 @@
+{
+  "name": "saasui-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing saasui.design SaaS UI design references to AI coding assistants.",
+  "type": "module",
+  "bin": {
+    "saasui-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "saas",
+    "ui",
+    "design",
+    "saasui"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.saasui.design",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  }
+}
